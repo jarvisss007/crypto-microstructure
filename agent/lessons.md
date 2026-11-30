@@ -1722,3 +1722,7 @@ A late run loses a day of the standing question: at 03:40 UTC the 10-09 day has 
 ## 2026-11-27 [flow] — GARUDA sweep
 - Standing question: resolver (prep) scored 11-25 YES at 5.731% (p 0.49) and 11-26 NO at 2.815% (p 0.49, n=1439) — the four-day run of range days ended on Thanksgiving. Base now 36/73 = 0.493; filed 11-28 at 0.49.
 - Full 11-26 session OFI -0.154 (852,981 trades), past the old 0.10 sell-side trigger. Recorded, not called: the 1-day ledger unit is retired (CRYP-002). Senior gate: "no signal is net-positive after costs".
+
+## 2026-11-30 [flow] — GARUDA sweep
+- Resolver (prep) scored 11-28 NO at 2.34% (filed p 0.49). Standing question: 31 scored days, 17 YES / 14 NO, 1 void. The base drifted 0.435 -> 0.50 as Oct-Nov ran volatile; filing at base follows it by design.
+- 11-29 OFI -0.012: balanced, no call (and the unit is retired anyway).
