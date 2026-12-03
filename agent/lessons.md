@@ -1730,3 +1730,7 @@ A late run loses a day of the standing question: at 03:40 UTC the 10-09 day has 
 ## 2026-12-02 [flow] — GARUDA sweep
 - Resolver (prep) scored 12-01 YES at 3.80% (filed p 0.50). Standing question: 32 scored days, 18 YES / 14 NO, 1 void. Three straight range days (4.72%, 4.84%, 3.80%); base 40/78 = 0.513, filed 12-03 at 0.51. Persistence stays an unregistered variant.
 - 12-01 OFI +0.013: balanced, no call (and the unit is retired anyway).
+
+## 2026-12-03 [flow] — GARUDA sweep
+- Resolver (prep) scored 12-02 YES at 3.33% (filed p 0.51). Standing question: 33 scored days, 19 YES / 14 NO, 1 void. Four straight range days (4.72%, 4.84%, 3.80%, 3.33%); base 41/79 = 0.519, filed 12-04 at 0.52. Persistence stays an unregistered variant.
+- 12-02 OFI -0.014: balanced, no call (and the unit is retired anyway).
