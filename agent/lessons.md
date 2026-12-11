@@ -1741,3 +1741,6 @@ A late run loses a day of the standing question: at 03:40 UTC the 10-09 day has 
 
 ## 2026-12-09 [flow] (GARUDA sweep)
 - Standing question: 12-08 resolved YES (4.31% vs 3.0%) at p 0.54. Running 23 YES / 14 NO (62%) against filed p ~0.54-0.55: the base trails a high-vol stretch, as a fixed-base filing must. Not a reason to shade p (CRYPTO-008).
+
+## 2026-12-11 [flow] (GARUDA sweep)
+- Standing question: prep resolved 12-10 range 8.116% > 3.0% -> YES at p 0.55. Book 39 scored days, 25 YES / 14 NO, 1 void. Eleven straight eligible YES days: a regime, one observation read eleven times, not eleven confirmations. Base drifted 0.435 -> 0.563 with it; filing at the base is the rule.
