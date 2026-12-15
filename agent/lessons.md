@@ -1747,3 +1747,7 @@ A late run loses a day of the standing question: at 03:40 UTC the 10-09 day has 
 
 ## 2026-12-14 [flow] (GARUDA sweep)
 - Resolved 12-11 YES (3.98% at p 0.56); 12-12 void (809 trade-bearing minutes, laptop asleep). The base has drifted up from the registered 0.435 to 0.562 over 89 days: the last month's regime is wider, and the tool already files at the running base.
+
+## 2026-12-15 [flow] (GARUDA sweep)
+- Nothing scored this run (12-15 row waiting on its minute file). Standing question 40 scored days, 26 YES / 14 NO, 2 void; filed 12-16 at the base 0.57 (51/90). Trailing-25 sd of filed p 0.059: zero dispersion by construction, so skill ~0 is the design, not a finding.
+- 12-14 session OFI -0.139 on 1.36M trades: SELL-HEAVY, past the old 0.10 trigger. Recorded, not called (CRYP-002 retired the daily unit) — this abstention is a retired unit, not balanced flow.
