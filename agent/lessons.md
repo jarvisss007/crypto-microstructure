@@ -1751,3 +1751,7 @@ A late run loses a day of the standing question: at 03:40 UTC the 10-09 day has 
 ## 2026-12-15 [flow] (GARUDA sweep)
 - Nothing scored this run (12-15 row waiting on its minute file). Standing question 40 scored days, 26 YES / 14 NO, 2 void; filed 12-16 at the base 0.57 (51/90). Trailing-25 sd of filed p 0.059: zero dispersion by construction, so skill ~0 is the design, not a finding.
 - 12-14 session OFI -0.139 on 1.36M trades: SELL-HEAVY, past the old 0.10 trigger. Recorded, not called (CRYP-002 retired the daily unit) — this abstention is a retired unit, not balanced flow.
+
+## 2026-12-16 [flow] (GARUDA sweep)
+- 12-15 range 5.73% -> YES at p 0.56 (prep resolver). Third straight >3% day after a 2.85% day; base moved 0.56 -> 0.57. Persistence of high-range days is visible but is a NEW registered variant if anyone wants to test it, never a shading of p.
+- 12-15 OFI -0.155, sell-heavy for a second day; recorded, not called (unit retired, CRYP-002).
