@@ -1755,3 +1755,7 @@ A late run loses a day of the standing question: at 03:40 UTC the 10-09 day has 
 ## 2026-12-16 [flow] (GARUDA sweep)
 - 12-15 range 5.73% -> YES at p 0.56 (prep resolver). Third straight >3% day after a 2.85% day; base moved 0.56 -> 0.57. Persistence of high-range days is visible but is a NEW registered variant if anyone wants to test it, never a shading of p.
 - 12-15 OFI -0.155, sell-heavy for a second day; recorded, not called (unit retired, CRYP-002).
+
+## 2026-12-17 [flow] (GARUDA sweep)
+- Prep resolved 12-16 range 6.46% -> YES at p 0.57. Fourth straight >5% day (12-14 6.67, 12-15 5.73, 12-16 6.46); base drifted to 53/92 = 0.58. The regime is wide; the registered question only lets the base move slowly, which is correct and costs skill on runs like this.
+- 12-16 OFI -0.060: the sell-heavy run (-0.139, -0.155) faded. Recorded so a non-call is not read as anything.
