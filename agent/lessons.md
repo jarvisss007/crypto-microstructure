@@ -1759,3 +1759,7 @@ A late run loses a day of the standing question: at 03:40 UTC the 10-09 day has 
 ## 2026-12-17 [flow] (GARUDA sweep)
 - Prep resolved 12-16 range 6.46% -> YES at p 0.57. Fourth straight >5% day (12-14 6.67, 12-15 5.73, 12-16 6.46); base drifted to 53/92 = 0.58. The regime is wide; the registered question only lets the base move slowly, which is correct and costs skill on runs like this.
 - 12-16 OFI -0.060: the sell-heavy run (-0.139, -0.155) faded. Recorded so a non-call is not read as anything.
+
+## 2026-12-18 [flow] (GARUDA sweep)
+- Prep resolved 12-17 range 6.01% -> YES at p 0.57. Fifth straight >5% day; base 54/93 = 0.58. The base still lags the regime by design.
+- 12-17 OFI +0.027: balanced. Recorded so a non-call is not read as anything.
