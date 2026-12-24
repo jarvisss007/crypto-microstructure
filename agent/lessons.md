@@ -1768,3 +1768,7 @@ A late run loses a day of the standing question: at 03:40 UTC the 10-09 day has 
 - No 12-21 UTC tape at all: research/data has no BTC-USD_2026-12-21 file and the 12-22 file's first trade is 04:46 UTC (20:46 PT 12-21). The Mac had no network through the whole 12-21 UTC day. A gap is never imputed; 12-21 is simply not in the reference class.
 - 12-19 row is void (1,282 trade-bearing minutes < 1,300). No row targets 12-20, 12-21 or 12-22 (no weekend sweep; this run started after 12-22 UTC began). Filed 12-23 at base 0.59 (56/95).
 - OFI recorded, not called (daily unit retired, CRYP-002): 12-19 +0.192 on a partial day (1,282 minutes), 12-20 -0.023. The +0.192 would have cleared the old 0.10 trigger; it is written here so the non-call is not read as balanced.
+
+## 2026-12-24 [flow] (GARUDA sweep, on time 08:29 PT)
+- Prep's resolver scored 12-23 YES (4.369% on a complete 1,440-minute day; filed .59). Standing question 31 YES / 14 NO in days (69% against a filed base near .59); n=45 days, one regime stretch, no skill claimed: p is the base by construction.
+- Filed target 12-26 at 0.59 (base 57/96). Sabha §59 checked: no stop or risk column exists in either book, so there is no stopped row to measure.
