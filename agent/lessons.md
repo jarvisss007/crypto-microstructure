@@ -1772,3 +1772,7 @@ A late run loses a day of the standing question: at 03:40 UTC the 10-09 day has 
 ## 2026-12-24 [flow] (GARUDA sweep, on time 08:29 PT)
 - Prep's resolver scored 12-23 YES (4.369% on a complete 1,440-minute day; filed .59). Standing question 31 YES / 14 NO in days (69% against a filed base near .59); n=45 days, one regime stretch, no skill claimed: p is the base by construction.
 - Filed target 12-26 at 0.59 (base 57/96). Sabha §59 checked: no stop or risk column exists in either book, so there is no stopped row to measure.
+
+## 2026-12-28 [flow] (GARUDA sweep, on time 08:30 PT)
+- Standing question: 3 days scored by prep, all YES at .59 (12-24 6.57%, 12-25 3.32%, 12-26 3.06%). Record 34 YES / 14 NO in days (71%) against a filed base near .59-.60: the question has run above its base since it started, and the base is drifting up to meet it (0.435 at registration, 0.600 now). That is the base rate learning, not the desk; skill stays ~0 by construction.
+- Two of the three YES days cleared the bar by under 0.35 points, and the unasked 12-27 missed by 0.01. Near the bar the outcome is a coin; nothing to read.
