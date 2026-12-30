@@ -199,8 +199,10 @@
     forecast ≈ the current price — i.e. it discovers there's no edge. The scoreboard proves
     it either way: <b>Skill &gt; 0</b> and <b>Hit-rate &gt; 50%</b> over many resolved
     predictions would be a real signal; hovering around 0 / 50% means random walk wins. It's
-    an honest experiment and an ML demo, <b>not a trading signal</b> — no live trade without a
-    proper backtest.
+    an honest experiment and an ML demo, <b>not a trading signal</b> — <b>paper only</b>: under
+    Rule 7 nothing trades live, backtest or not, until the sim gate is passed (40+ journaled sim
+    trades, positive expectancy after costs, no rule breaks in the last 20). The on-disk 15-min
+    rung of this instrument (agent/horizon_forecaster.py) was stopped on 2026-10-02 (CRYPTO-006): no skill over ~45,000 scored forecasts.
   </div>
   <div class="nav">sibling tool: <a href="index.html">microstructure lab →</a> · Coinbase public data · no API key</div>
 </div>
