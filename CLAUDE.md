@@ -35,12 +35,12 @@ itself for.
 - Benchmark: climatology / base-rate-matched null per horizon
 - **CRYPTO-006 — the 1/5/15-minute direction forecasters are RETIRED (2026-10-02).** Ruled by Anupam ('go ahead', 2026-10-02 10:24 PT), adopting the recommended option, option (a) STOP.
   The question is ANSWERED, no skill: 147,819 scored forecasts, Brier skill -0.0135 / -0.0374 / -0.0908 at +1 / +5 / +15 min, all below the
-  base rate (numbers and the restore commands: README top). `com.anupam.crypto-minute` and `com.anupam.crypto-horizons` are
+  base rate (numbers: README top; the restore commands: `docs/SHUTDOWN_2026-10-02.md`). `com.anupam.crypto-minute` and `com.anupam.crypto-horizons` are
   unloaded; their plists sit in `~/Library/LaunchAgents/retired/`. **Do not restart them, and do not run `agent/minute_forecaster.py`
   or `agent/horizon_forecaster.py` by hand** (a manual tick appends to a frozen book). `agent/minute_forecasts.csv`,
-  `agent/forecasts_5m.csv`, `agent/forecasts_15m.csv` and their state files are history, byte-pinned (sha256 in the README; the
-  `_crypto006_` checks are proposed in `PROPOSED_resolver_changes_CRYPTO-006.py`; the freeze is ADVISORY until they are integrated
-  into resolver.py): never edit, re-score or void a row (BENCH-002).
+  `agent/forecasts_5m.csv`, `agent/forecasts_15m.csv` and their state files are history, byte-pinned (sha256 in `docs/SHUTDOWN_2026-10-02.md`; the
+  `_crypto006_` checks proposed in `PROPOSED_resolver_changes_CRYPTO-006.py` are integrated into resolver.py and run as
+  `crypto006_executed` under CRYPTO-007): never edit, re-score or void a row (BENCH-002).
   A quiet scoreboard is the intended state, not a dead
   writer. The collector, the nightly rotation and the paper crypto desk (`~/crypto-desk`) keep running. A restart is Anupam's ruling.
   The flow agent's daily forecast was RE-AIMED by CRYPTO-008 (effective 2026-10-04): it files ONE standing volatility question on the recorded tape,
