@@ -89,6 +89,7 @@ def rb(path):
 
 class Base(unittest.TestCase):
     def setUp(self):
+        self._paths = (rq.BOOK, rq.MINUTES)              # HERMETIC (audit 12-29): main()'s test hooks repoint these for the whole process
         self.tmp = tempfile.TemporaryDirectory()
         self.mdir = os.path.join(self.tmp.name, "research", "minutes")
         self.rawdir = os.path.join(self.tmp.name, "research", "data")
@@ -97,6 +98,7 @@ class Base(unittest.TestCase):
         self.book = os.path.join(self.tmp.name, "forecasts.csv")
 
     def tearDown(self):
+        rq.BOOK, rq.MINUTES = self._paths                # the next test starts on the tool's own defaults, not this test's scratch dir
         self.tmp.cleanup()
 
     def raw(self, day, ext=".csv.gz"):
@@ -390,18 +392,35 @@ class TestFile(Base):
 
 @unittest.skipUnless(os.path.exists(REAL_BOOK) and os.path.isdir(REAL_MINUTES), "needs the lab's real book and minute files (read only)")
 class TestAgainstTheRealLab(Base):
+    def frozen_minutes(self):
+        """HERMETIC (audit 12-29): a scratch copy of the real minute files that can resolve nothing in the copied book. Only the days
+        BEFORE the copied book's earliest pending canonical row are copied (copy2 keeps each file's mtime, which MIN_FILE_AGE_S reads), so
+        no pending row finds its own day's file or a later one, and the scratch raw directory beside it is empty - whatever night the
+        suite runs. Before this the tests read the live directory and failed every night between the rotation writing a pending row's
+        file (~00:40 UTC) and the resolver scoring it (2026-12-29: the 12-29 row). Production paths are untouched."""
+        pending = [m.group(1) for m in (rq.Q_RE.match((r["question"] or "").strip()) for r in read(self.book)
+                                        if not (r["outcome"] or "").strip()) if m]
+        cut = min(pending) if pending else "9999-12-31"
+        for f in sorted(os.listdir(REAL_MINUTES)):
+            m = re.match(r"BTC-USD_(\d{4}-\d{2}-\d{2})\.csv$", f)
+            if m and m.group(1) < cut:
+                shutil.copy2(os.path.join(REAL_MINUTES, f), self.mdir)
+        return self.mdir
+
     def test_old_rows_stay_byte_identical_after_file_and_after_resolve(self):
         shutil.copy(REAL_BOOK, self.book)
         old = rb(self.book)
         self.assertIn(b"\r\n", old)
-        code, out = run(self.book, REAL_MINUTES, "file", "--note", "rehearsal on a COPY of the real book, never the real one",
+        mdir = self.frozen_minutes()
+        self.assertTrue(os.listdir(mdir))                                                      # real files, frozen before any pending row
+        code, out = run(self.book, mdir, "file", "--note", "rehearsal on a COPY of the real book, never the real one",
                         "--now", "2099-06-09T08:30:00-07:00")
         self.assertEqual(code, 0, out)
         new = rb(self.book)
         self.assertTrue(new.startswith(old), "every existing byte of the real book must survive the atomic rewrite")
         self.assertEqual(new[len(old):].count(b"\r\n"), 1)
         self.assertEqual(len(read(self.book)), len(read(REAL_BOOK)) + 1)
-        code, out = run(self.book, REAL_MINUTES, "resolve", "--today", "2099-06-30")           # the real tape has no 2099 file: waiting, nothing changes
+        code, out = run(self.book, mdir, "resolve", "--today", "2099-06-30")                   # no 2099 file and no pending row's file: waiting, nothing changes
         self.assertEqual(code, 0, out)
         self.assertEqual(rb(self.book), new)
         self.assertEqual(rb(REAL_BOOK), old if REAL_BOOK == self.book else rb(REAL_BOOK))      # the real book itself was never opened for writing
@@ -409,13 +428,13 @@ class TestAgainstTheRealLab(Base):
     def test_legacy_rows_are_listed_and_untouched_by_resolve(self):
         shutil.copy(REAL_BOOK, self.book)
         old = rb(self.book)
-        code, out = run(self.book, REAL_MINUTES, "resolve", "--today", "2026-12-31")
+        code, out = run(self.book, self.frozen_minutes(), "resolve", "--today", "2026-12-31")
         self.assertEqual(rb(self.book), old)
         if any(not (r["outcome"] or "").strip() and r["question"].startswith(rq.LEGACY_PREFIX) for r in read(self.book)):
             self.assertIn("LEGACY", out)
 
     def test_reference_matches_an_independent_count_and_the_mandate_text(self):
-        ref = rq.reference(dt.date(2026, 10, 2))
+        ref = rq.reference(dt.date(2026, 10, 2), REAL_MINUTES)                  # the directory the independent count below reads
         indep_n = indep_k = 0
         for f in sorted(os.listdir(REAL_MINUTES)):
             m = re.match(r"BTC-USD_(\d{4}-\d{2}-\d{2})\.csv$", f)
