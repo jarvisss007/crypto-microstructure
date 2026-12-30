@@ -1780,3 +1780,7 @@ A late run loses a day of the standing question: at 03:40 UTC the 10-09 day has 
 ## 2026-12-29 [flow] (GARUDA sweep, on time 08:30 PT)
 - Nothing scored: the one due-next row (12-29 UTC) has not ended. Record unchanged at 34 YES / 14 NO / 3 void in days. Filed target 12-30 at 0.60 (base 61/101).
 - The last three eligible days ran 3.06%, 2.99%, 3.69%: the tape is sitting on the bar. A filed .60 on a day that lands within 0.1 of the bar is scored on a coin; no conditional is registered and none is invented.
+
+## 2026-12-30 [flow] (GARUDA sweep, on time 08:30 PT)
+- Prep's resolver scored 12-29 YES (3.280% on 1,438 minutes; filed .60). Filed target 12-31 at 0.61 (base 62/102). The base has moved from 0.435 at registration to 0.608: the base rate learning the regime, not the desk. No skill claimed.
+- Four eligible days in a row within 0.7 points of the 3.0% bar (3.06, 2.99, 3.69, 3.28). A conditional on that is a new registered variant; none is invented here.
