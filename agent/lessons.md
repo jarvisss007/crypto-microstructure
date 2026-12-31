@@ -1784,3 +1784,8 @@ A late run loses a day of the standing question: at 03:40 UTC the 10-09 day has 
 ## 2026-12-30 [flow] (GARUDA sweep, on time 08:30 PT)
 - Prep's resolver scored 12-29 YES (3.280% on 1,438 minutes; filed .60). Filed target 12-31 at 0.61 (base 62/102). The base has moved from 0.435 at registration to 0.608: the base rate learning the regime, not the desk. No skill claimed.
 - Four eligible days in a row within 0.7 points of the 3.0% bar (3.06, 2.99, 3.69, 3.28). A conditional on that is a new registered variant; none is invented here.
+
+## 2026-12-31 [flow] (GARUDA sweep, on time 08:30 PT)
+- Prep's resolver scored 12-30 YES (5.222% on 1,439 minutes; filed .60). Record 36 YES / 14 NO / 3 void in days. Filed target 2027-01-01 at 0.61 (base 63/103).
+- The question has resolved YES 72% of the time against filed p near .60; the base rises toward it one day at a time (0.435 at registration, 0.612 now). That gap is one volatile stretch, not skill: p is the base by construction.
+- 01-01 is a US holiday. No holiday conditional is registered, so none is applied.
