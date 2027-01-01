@@ -182,5 +182,42 @@
   ],
   "mb": 295,
   "released": "2026-12-01T01:42+00:00"
+ },
+ "2026-12": {
+  "tag": "data-2026-12",
+  "files": [
+   "BTC-USD_2026-12-01.csv.gz",
+   "BTC-USD_2026-12-02.csv.gz",
+   "BTC-USD_2026-12-03.csv.gz",
+   "BTC-USD_2026-12-04.csv.gz",
+   "BTC-USD_2026-12-05.csv.gz",
+   "BTC-USD_2026-12-06.csv.gz",
+   "BTC-USD_2026-12-07.csv.gz",
+   "BTC-USD_2026-12-08.csv.gz",
+   "BTC-USD_2026-12-09.csv.gz",
+   "BTC-USD_2026-12-10.csv.gz",
+   "BTC-USD_2026-12-11.csv.gz",
+   "BTC-USD_2026-12-12.csv.gz",
+   "BTC-USD_2026-12-13.csv.gz",
+   "BTC-USD_2026-12-14.csv.gz",
+   "BTC-USD_2026-12-15.csv.gz",
+   "BTC-USD_2026-12-16.csv.gz",
+   "BTC-USD_2026-12-17.csv.gz",
+   "BTC-USD_2026-12-18.csv.gz",
+   "BTC-USD_2026-12-19.csv.gz",
+   "BTC-USD_2026-12-20.csv.gz",
+   "BTC-USD_2026-12-22.csv.gz",
+   "BTC-USD_2026-12-23.csv.gz",
+   "BTC-USD_2026-12-24.csv.gz",
+   "BTC-USD_2026-12-25.csv.gz",
+   "BTC-USD_2026-12-26.csv.gz",
+   "BTC-USD_2026-12-27.csv.gz",
+   "BTC-USD_2026-12-28.csv.gz",
+   "BTC-USD_2026-12-29.csv.gz",
+   "BTC-USD_2026-12-30.csv.gz",
+   "BTC-USD_2026-12-31.csv.gz"
+  ],
+  "mb": 379,
+  "released": "2027-01-01T01:41+00:00"
  }
 }
